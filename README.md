@@ -67,9 +67,3 @@
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/MekdesMergaB)
 
 
----
-
-*If you'd like, I can also:*
-- Replace the current GIF with a custom, branded banner (I can create a simple GIF or SVG) 
-- Add a Projects section with direct links to repos and badges showing stars/language
-- Create a lightweight portfolio page and link it from the README
